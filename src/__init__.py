@@ -1,0 +1,2 @@
+"""Pills checker package."""
+
